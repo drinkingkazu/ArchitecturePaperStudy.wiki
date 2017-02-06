@@ -4,6 +4,25 @@ If you updated it, please push and the followings should be updated accordingly!
 
 ***
 
+## VGG Family
+***VGG16a*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_vgg16a) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![vgg16a](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_vgg16a_loss.png) | ![vgg16a](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/vgg16a.png) |
+
+***VGG16b*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_vgg16b) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![vgg16b](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_vgg16b_loss.png) | ![vgg16b](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/vgg16b.png) |
+
+***VGG16c*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_vgg16c) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![vgg16c](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_vgg16c_loss.png) | ![vgg16c](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/vgg16c.png) |
+
 ## Plain-ResNet Family
 ***ResNet10b*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_plainresnet10b) 
 
