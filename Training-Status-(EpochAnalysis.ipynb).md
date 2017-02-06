@@ -65,3 +65,35 @@ If you updated it, please push and the followings should be updated accordingly!
 | Training Status | EpochAnalysis Output |
 |:-------------------------:|:-------------------------:|
 | ![plainresnet20b_w4](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/kwierman_sp_plainresnet20b_w4_loss.png)| ![plainresnet20b_w4](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/plainresnet20b_w4.png) |
+
+## ResNet Family
+***ResNet14b*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_resnet14b) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![resnet14b](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_resnet14b_loss.png) | ![resnet14b](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/resnet14b.png) |
+
+***ResNet14b_w4*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_resnet14b_w4) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![resnet14b_w4](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_resnet14b_w4_loss.png) | ![resnet14b_w4](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/resnet14b_w4.png) |
+
+***ResNet29b*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_resnet29b) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![resnet29b](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_resnet29b_loss.png) | ![resnet29b](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/resnet29b.png) |
+
+***ResNet29b_w4*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_resnet29b_w4) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![resnet29b_w4](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_resnet29b_w4_loss.png) | ![resnet29b_w4](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/resnet29b_w4.png) |
+
+***ResNet50b*** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_resnet50b) 
+
+| Training Status | EpochAnalysis Output |
+|:-------------------------:|:-------------------------:|
+| ![resnet50b](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/drinkingkazu_sp_resnet50b_loss.png) | ![resnet50b](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/EpochAnalysisImages/resnet50b.png) |
+
