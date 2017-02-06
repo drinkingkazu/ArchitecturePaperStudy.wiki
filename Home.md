@@ -39,10 +39,10 @@ ResNet20b ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#
 
 | Training Status | EpochAnalysis Output |
 |:-------------------------:|:-------------------------:|
-| ![plainresnet20b](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/kwierman_sp_plainresnet20b]_loss.png)| ![plainresnet20b](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/plainresnet20b].png) |
+| ![plainresnet20b](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/kwierman_sp_plainresnet20b_loss.png)| ![plainresnet20b](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/plainresnet20b.png) |
 
 ResNet20b_w4 ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_plainresnet20b]_w4)
 
 | Training Status | EpochAnalysis Output |
 |:-------------------------:|:-------------------------:|
-| ![plainresnet20b_w4](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/kwierman_sp_plainresnet20b]_w4_loss.png)| ![plainresnet20b_w4](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/plainresnet20b]_w4.png) |
+| ![plainresnet20b_w4](https://www.nevis.columbia.edu/~kazuhiro/wu_monitor/plotter_figure/kwierman_sp_plainresnet20b_w4_loss.png)| ![plainresnet20b_w4](https://raw.githubusercontent.com/drinkingkazu/ArchitecturePaperStudy/master/plainresnet20b_w4.png) |
