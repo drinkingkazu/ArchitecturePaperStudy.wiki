@@ -5,7 +5,7 @@ If you updated it, please push and the followings should be updated accordingly!
 ***
 
 ## Plain-ResNet Family
-ResNet10b ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_plainresnet10b) 
+****ResNet10b**** ... [View Network](https://www.nevis.columbia.edu/~kazuhiro/netscope/#/preset/drinkingkazu_sp_plainresnet10b) 
 
 | Training Status | EpochAnalysis Output |
 |:-------------------------:|:-------------------------:|
